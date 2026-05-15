@@ -60,4 +60,4 @@ regions ──< customers ──< orders ──< order_items >── products >�
 
 ---
 
-> Made by [Your Name](https://github.com/yourusername)
+> Made by [Rishika](https://github.com/Rishika30-10)
